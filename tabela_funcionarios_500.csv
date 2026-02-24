@@ -1,0 +1,501 @@
+﻿Nome,Cargo,Salário,Sexo
+Carlos Silva,Diretor,0,Masculino
+Lucas Costa,Analista de Dados,7809,Masculino
+Fernando Nascimento,Recursos Humanos,9735,Masculino
+Fernando Almeida,Diretor,9801,Masculino
+Beatriz Nascimento,Designer UX,4656,Feminino
+Carlos Silva,Gerente de Projetos,4294,Masculino
+Beatriz Lima,Estagiário,8540,Feminino
+Carlos Oliveira,Vendedor,13356,Masculino
+Tiago Rubeniano,Coordenador,8448,Masculino
+Letícia Oliveira,Recursos Humanos,8127,Feminino
+Ricardo Santos,Diretor,12723,Masculino
+Letícia Rodrigues,Vendedor,6264,Feminino
+Letícia Pereira,Gerente de Projetos,9207,Feminino
+Beatriz Santos,Gerente de Projetos,11260,Feminino
+Paula Almeida,Desenvolvedor,7288,Feminino
+Julia Almeida,Gerente de Projetos,9571,Feminino
+João Costa,Coordenador,6596,Masculino
+Tiago Santos,Coordenador,4323,Masculino
+Ricardo Pereira,Designer UX,13947,Masculino
+Marina Silva,Estagiário,3554,Feminino
+Larissa Rodrigues,Gerente de Projetos,0,Feminino
+Mateus Rodrigues,Recursos Humanos,9353,Masculino
+João Oliveira,Estagiário,6997,Masculino
+Julia Souza,Gerente de Projetos,8376,Feminino
+Camila Rubeniano,Analista de Dados,7550,Feminino
+Larissa Oliveira,Designer UX,4626,Feminino
+Bruno Oliveira,Designer UX,9983,Masculino
+Larissa Souza,Gerente de Projetos,14179,Feminino
+Fernando Rodrigues,Gerente de Projetos,5260,Masculino
+Paula Rodrigues,Analista de Dados,4208,Feminino
+Marina Almeida,Desenvolvedor,12691,Feminino
+Ricardo Oliveira,Estagiário,6387,Masculino
+Beatriz Almeida,Recursos Humanos,3807,Feminino
+André Almeida,Gerente de Projetos,2957,Masculino
+Ricardo Souza,Vendedor,6025,Masculino
+Fernando Lima,Coordenador,8124,Masculino
+Letícia Costa,Vendedor,6165,Feminino
+Bruno Costa,Desenvolvedor,3961,Masculino
+Felipe Souza,Coordenador,5598,Masculino
+João Souza,Diretor,7628,Masculino
+Amanda Almeida,Vendedor,0,Feminino
+Amanda Nascimento,Vendedor,5125,Feminino
+Amanda Rubeniano,Recursos Humanos,14591,Feminino
+Beatriz Oliveira,Diretor,6860,Feminino
+Paula Souza,Recursos Humanos,13359,Feminino
+Beatriz Almeida,Designer UX,2913,Feminino
+Amanda Silva,Diretor,6657,Feminino
+Ricardo Rodrigues,Coordenador,8096,Masculino
+Carlos Rodrigues,Recursos Humanos,13497,Masculino
+Amanda Costa,Vendedor,11959,Feminino
+Felipe Silva,Diretor,5376,Masculino
+Tiago Silva,Gerente de Projetos,7767,Masculino
+Bruno Nascimento,Recursos Humanos,9991,Masculino
+Fernando Souza,Gerente de Projetos,4292,Masculino
+Beatriz Rodrigues,Diretor,6791,Feminino
+Paula Pereira,Designer UX,11625,Feminino
+Tiago Rubeniano,Vendedor,4542,Masculino
+Letícia Santos,Analista de Dados,14225,Feminino
+Lucas Rubeniano,Analista de Dados,4150,Masculino
+Julia Rubeniano,Diretor,3074,Feminino
+Bruno Souza,Gerente de Projetos,0,Masculino
+Fernando Costa,Coordenador,2786,Masculino
+Mateus Lima,Desenvolvedor,13677,Masculino
+Lucas Costa,Vendedor,8845,Masculino
+Larissa Almeida,Estagiário,9190,Feminino
+Letícia Oliveira,Desenvolvedor,12524,Feminino
+Larissa Rubeniano,Diretor,5972,Feminino
+Carlos Almeida,Diretor,5611,Masculino
+Beatriz Silva,Analista de Dados,4950,Feminino
+Bruno Rubeniano,Gerente de Projetos,4597,Masculino
+Letícia Silva,Designer UX,11826,Feminino
+Carlos Costa,Designer UX,6824,Masculino
+Bruno Lima,Designer UX,4318,Masculino
+Ana Rodrigues,Gerente de Projetos,13401,Feminino
+João Nascimento,Coordenador,4363,Masculino
+Marina Rodrigues,Gerente de Projetos,2827,Feminino
+Letícia Silva,Estagiário,13313,Feminino
+Ana Souza,Analista de Dados,14885,Feminino
+Bruno Silva,Coordenador,13445,Masculino
+André Souza,Designer UX,6698,Masculino
+Fernanda Rodrigues,Vendedor,0,Feminino
+Lucas Santos,Coordenador,8392,Masculino
+Fernando Nascimento,Gerente de Projetos,8180,Masculino
+Paula Rodrigues,Recursos Humanos,14638,Feminino
+Bruno Pereira,Estagiário,11687,Masculino
+Fernanda Lima,Estagiário,4130,Feminino
+Bruno Silva,Desenvolvedor,8121,Masculino
+Amanda Costa,Diretor,13030,Feminino
+Camila Costa,Recursos Humanos,10917,Feminino
+Letícia Costa,Diretor,8636,Feminino
+Felipe Nascimento,Recursos Humanos,7130,Masculino
+Larissa Pereira,Gerente de Projetos,14942,Feminino
+Mateus Almeida,Vendedor,8952,Masculino
+André Costa,Analista de Dados,4441,Masculino
+Ana Rodrigues,Analista de Dados,11984,Feminino
+Beatriz Rodrigues,Gerente de Projetos,12493,Feminino
+Ana Souza,Estagiário,4137,Feminino
+Mateus Rodrigues,Estagiário,11241,Masculino
+Amanda Lima,Recursos Humanos,3690,Feminino
+Julia Souza,Designer UX,6461,Feminino
+Paula Rubeniano,Estagiário,0,Feminino
+Ricardo Oliveira,Gerente de Projetos,14324,Masculino
+Fernando Almeida,Gerente de Projetos,8245,Masculino
+Mateus Pereira,Analista de Dados,4725,Masculino
+Carlos Santos,Gerente de Projetos,8079,Masculino
+Mateus Pereira,Vendedor,14612,Masculino
+Larissa Rodrigues,Gerente de Projetos,10655,Feminino
+Felipe Oliveira,Vendedor,10526,Masculino
+Ricardo Almeida,Analista de Dados,5732,Masculino
+Fernando Oliveira,Analista de Dados,6734,Masculino
+Camila Nascimento,Designer UX,4036,Feminino
+João Oliveira,Analista de Dados,7398,Masculino
+Larissa Rubeniano,Diretor,5835,Feminino
+Julia Lima,Coordenador,8379,Feminino
+Larissa Lima,Vendedor,3130,Feminino
+Marina Rubeniano,Recursos Humanos,7088,Feminino
+Bruno Almeida,Designer UX,14643,Masculino
+Fernanda Almeida,Gerente de Projetos,3007,Feminino
+Paula Costa,Estagiário,8245,Feminino
+Beatriz Santos,Recursos Humanos,5506,Feminino
+André Rodrigues,Coordenador,0,Masculino
+Ricardo Nascimento,Gerente de Projetos,4237,Masculino
+Camila Almeida,Recursos Humanos,9602,Feminino
+André Nascimento,Estagiário,8871,Masculino
+Larissa Pereira,Diretor,6615,Feminino
+André Pereira,Recursos Humanos,8849,Masculino
+Mateus Rubeniano,Desenvolvedor,12463,Masculino
+Mateus Silva,Gerente de Projetos,14405,Masculino
+Letícia Pereira,Diretor,13808,Feminino
+Amanda Souza,Vendedor,6883,Feminino
+Letícia Oliveira,Vendedor,6995,Feminino
+Larissa Rubeniano,Analista de Dados,13441,Feminino
+Tiago Rubeniano,Designer UX,7087,Masculino
+André Nascimento,Desenvolvedor,11118,Masculino
+André Souza,Diretor,7154,Masculino
+Marina Lima,Designer UX,2796,Feminino
+Julia Pereira,Analista de Dados,14200,Feminino
+Letícia Pereira,Desenvolvedor,6224,Feminino
+Fernanda Oliveira,Designer UX,5897,Feminino
+Julia Pereira,Designer UX,11905,Feminino
+Amanda Almeida,Coordenador,0,Feminino
+Larissa Silva,Diretor,13736,Feminino
+Beatriz Oliveira,Analista de Dados,13959,Feminino
+André Oliveira,Gerente de Projetos,7467,Masculino
+Letícia Lima,Designer UX,12069,Feminino
+Larissa Santos,Coordenador,5048,Feminino
+Amanda Pereira,Estagiário,3374,Feminino
+André Santos,Estagiário,10057,Masculino
+Marina Rodrigues,Estagiário,6833,Feminino
+Paula Lima,Gerente de Projetos,3117,Feminino
+Amanda Oliveira,Vendedor,14199,Feminino
+Amanda Rodrigues,Desenvolvedor,14828,Feminino
+André Rodrigues,Designer UX,5780,Masculino
+Larissa Oliveira,Estagiário,13677,Feminino
+Larissa Santos,Gerente de Projetos,12650,Feminino
+Lucas Almeida,Desenvolvedor,12735,Masculino
+João Rodrigues,Desenvolvedor,7027,Masculino
+Marina Silva,Desenvolvedor,8414,Feminino
+Fernando Rodrigues,Gerente de Projetos,3074,Masculino
+Amanda Pereira,Gerente de Projetos,9329,Feminino
+Camila Oliveira,Analista de Dados,0,Feminino
+Julia Oliveira,Recursos Humanos,6077,Feminino
+Beatriz Nascimento,Analista de Dados,9883,Feminino
+Fernanda Nascimento,Designer UX,9108,Feminino
+Felipe Lima,Vendedor,5263,Masculino
+Camila Lima,Gerente de Projetos,10438,Feminino
+Mateus Rubeniano,Desenvolvedor,3912,Masculino
+Larissa Silva,Recursos Humanos,5543,Feminino
+Paula Oliveira,Diretor,8748,Feminino
+André Silva,Vendedor,10962,Masculino
+Paula Souza,Recursos Humanos,10664,Feminino
+Mateus Almeida,Diretor,4838,Masculino
+Mateus Almeida,Analista de Dados,12624,Masculino
+Letícia Oliveira,Gerente de Projetos,5027,Feminino
+Amanda Rubeniano,Designer UX,9715,Feminino
+Carlos Lima,Vendedor,9843,Masculino
+Ana Rubeniano,Desenvolvedor,12876,Feminino
+Marina Pereira,Desenvolvedor,12998,Feminino
+André Rubeniano,Estagiário,11827,Masculino
+Camila Almeida,Vendedor,6391,Feminino
+João Rodrigues,Estagiário,0,Masculino
+Tiago Costa,Vendedor,6421,Masculino
+Felipe Costa,Gerente de Projetos,3071,Masculino
+Larissa Santos,Designer UX,4820,Feminino
+Carlos Lima,Estagiário,2549,Masculino
+João Costa,Estagiário,3822,Masculino
+Lucas Pereira,Desenvolvedor,13650,Masculino
+Mateus Rubeniano,Analista de Dados,9540,Masculino
+Letícia Souza,Analista de Dados,11233,Feminino
+Paula Lima,Analista de Dados,8481,Feminino
+Carlos Almeida,Coordenador,2733,Masculino
+Larissa Lima,Coordenador,10055,Feminino
+Ricardo Costa,Gerente de Projetos,9090,Masculino
+Beatriz Santos,Estagiário,13487,Feminino
+Fernanda Almeida,Estagiário,4288,Feminino
+Beatriz Souza,Analista de Dados,7774,Feminino
+Larissa Rubeniano,Recursos Humanos,14148,Feminino
+Amanda Silva,Diretor,4017,Feminino
+Fernanda Almeida,Vendedor,3395,Feminino
+Mateus Costa,Analista de Dados,7421,Masculino
+Felipe Silva,Analista de Dados,0,Masculino
+Carlos Silva,Analista de Dados,3706,Masculino
+Carlos Nascimento,Recursos Humanos,12335,Masculino
+Paula Rodrigues,Analista de Dados,4840,Feminino
+Ricardo Souza,Vendedor,12038,Masculino
+Letícia Pereira,Gerente de Projetos,9911,Feminino
+Ricardo Pereira,Diretor,12119,Masculino
+João Oliveira,Gerente de Projetos,8309,Masculino
+Fernanda Costa,Analista de Dados,6852,Feminino
+Carlos Souza,Desenvolvedor,4378,Masculino
+Paula Silva,Diretor,4919,Feminino
+Camila Souza,Recursos Humanos,13483,Feminino
+Julia Costa,Recursos Humanos,4878,Feminino
+Amanda Almeida,Designer UX,9194,Feminino
+Felipe Rodrigues,Designer UX,7908,Masculino
+Paula Rubeniano,Recursos Humanos,4069,Feminino
+André Silva,Estagiário,14310,Masculino
+Larissa Rubeniano,Diretor,14097,Feminino
+Felipe Lima,Gerente de Projetos,7347,Masculino
+Mateus Rodrigues,Diretor,13246,Masculino
+Fernanda Pereira,Recursos Humanos,0,Feminino
+Fernando Santos,Coordenador,3092,Masculino
+Marina Rodrigues,Estagiário,7676,Feminino
+Carlos Rubeniano,Estagiário,12590,Masculino
+Amanda Almeida,Designer UX,7832,Feminino
+Fernanda Rodrigues,Coordenador,6008,Feminino
+Beatriz Silva,Vendedor,3119,Feminino
+Mateus Souza,Gerente de Projetos,2838,Masculino
+Felipe Souza,Analista de Dados,14210,Masculino
+Letícia Rubeniano,Desenvolvedor,8908,Feminino
+Camila Oliveira,Coordenador,7335,Feminino
+Bruno Almeida,Designer UX,3797,Masculino
+Ricardo Souza,Recursos Humanos,8796,Masculino
+Carlos Souza,Desenvolvedor,2664,Masculino
+Ricardo Silva,Designer UX,5049,Masculino
+Julia Rubeniano,Gerente de Projetos,10300,Feminino
+Letícia Pereira,Vendedor,9227,Feminino
+Letícia Costa,Desenvolvedor,6110,Feminino
+Mateus Rubeniano,Recursos Humanos,6691,Masculino
+Paula Almeida,Vendedor,8512,Feminino
+Ana Lima,Diretor,0,Feminino
+Bruno Santos,Gerente de Projetos,8796,Masculino
+Camila Souza,Recursos Humanos,8077,Feminino
+Amanda Nascimento,Vendedor,2605,Feminino
+Larissa Lima,Vendedor,12331,Feminino
+Bruno Silva,Desenvolvedor,5111,Masculino
+André Rubeniano,Gerente de Projetos,8814,Masculino
+Carlos Lima,Vendedor,10408,Masculino
+Camila Rodrigues,Recursos Humanos,7029,Feminino
+Carlos Almeida,Recursos Humanos,14134,Masculino
+Paula Rubeniano,Analista de Dados,4116,Feminino
+Carlos Silva,Recursos Humanos,11761,Masculino
+Ana Lima,Coordenador,6447,Feminino
+André Rubeniano,Designer UX,9938,Masculino
+Paula Costa,Gerente de Projetos,6417,Feminino
+Julia Souza,Desenvolvedor,8557,Feminino
+Felipe Rubeniano,Desenvolvedor,5514,Masculino
+Felipe Souza,Estagiário,7392,Masculino
+Ricardo Rubeniano,Gerente de Projetos,12709,Masculino
+Paula Rubeniano,Recursos Humanos,5469,Feminino
+Fernando Costa,Designer UX,0,Masculino
+Marina Lima,Diretor,5633,Feminino
+Julia Pereira,Analista de Dados,8077,Feminino
+Carlos Pereira,Estagiário,7404,Masculino
+André Lima,Designer UX,5416,Masculino
+Ricardo Oliveira,Analista de Dados,8077,Masculino
+Marina Pereira,Analista de Dados,13381,Feminino
+Fernando Costa,Vendedor,12864,Masculino
+Larissa Pereira,Estagiário,5865,Feminino
+Beatriz Lima,Vendedor,6123,Feminino
+Mateus Costa,Estagiário,14311,Masculino
+Fernanda Almeida,Analista de Dados,3297,Feminino
+Amanda Souza,Recursos Humanos,2628,Feminino
+Mateus Souza,Desenvolvedor,3318,Masculino
+João Almeida,Gerente de Projetos,7515,Masculino
+Ana Almeida,Gerente de Projetos,6001,Feminino
+Ricardo Costa,Vendedor,12407,Masculino
+Ana Pereira,Gerente de Projetos,6825,Feminino
+Ana Rubeniano,Diretor,4061,Feminino
+Camila Rubeniano,Estagiário,2799,Feminino
+Bruno Rubeniano,Designer UX,0,Masculino
+Camila Rodrigues,Desenvolvedor,9118,Feminino
+Carlos Nascimento,Estagiário,8886,Masculino
+Larissa Lima,Diretor,7646,Feminino
+João Costa,Estagiário,3025,Masculino
+Letícia Souza,Desenvolvedor,7357,Feminino
+Ana Costa,Estagiário,10416,Feminino
+Tiago Rubeniano,Coordenador,12086,Masculino
+Camila Oliveira,Recursos Humanos,9549,Feminino
+Fernando Rodrigues,Coordenador,11899,Masculino
+Amanda Almeida,Desenvolvedor,13475,Feminino
+André Costa,Coordenador,13245,Masculino
+João Lima,Vendedor,8146,Masculino
+Amanda Silva,Diretor,10082,Feminino
+Larissa Souza,Recursos Humanos,11072,Feminino
+Beatriz Souza,Estagiário,11071,Feminino
+Lucas Silva,Diretor,4107,Masculino
+Julia Almeida,Diretor,12021,Feminino
+João Nascimento,Estagiário,10465,Masculino
+Letícia Souza,Recursos Humanos,7284,Feminino
+Mateus Almeida,Analista de Dados,0,Masculino
+Letícia Santos,Recursos Humanos,12508,Feminino
+João Lima,Gerente de Projetos,7168,Masculino
+Fernando Oliveira,Estagiário,5665,Masculino
+Beatriz Pereira,Analista de Dados,4021,Feminino
+André Nascimento,Recursos Humanos,13953,Masculino
+Fernanda Silva,Desenvolvedor,5034,Feminino
+Ricardo Almeida,Coordenador,10611,Masculino
+João Nascimento,Diretor,6134,Masculino
+Felipe Almeida,Vendedor,12205,Masculino
+André Oliveira,Designer UX,4029,Masculino
+Marina Pereira,Desenvolvedor,11225,Feminino
+Ana Almeida,Diretor,3935,Feminino
+Marina Santos,Gerente de Projetos,10871,Feminino
+Lucas Lima,Diretor,6211,Masculino
+André Lima,Desenvolvedor,11430,Masculino
+Felipe Lima,Estagiário,10055,Masculino
+Tiago Santos,Estagiário,8384,Masculino
+Beatriz Almeida,Estagiário,3122,Feminino
+Paula Costa,Designer UX,12232,Feminino
+Ana Almeida,Recursos Humanos,0,Feminino
+Bruno Costa,Vendedor,5389,Masculino
+Camila Rodrigues,Recursos Humanos,8142,Feminino
+Bruno Santos,Gerente de Projetos,5342,Masculino
+João Souza,Gerente de Projetos,5354,Masculino
+Letícia Lima,Recursos Humanos,14434,Feminino
+Fernanda Oliveira,Vendedor,13797,Feminino
+Ricardo Rubeniano,Desenvolvedor,9620,Masculino
+Ricardo Souza,Coordenador,13188,Masculino
+Lucas Rubeniano,Recursos Humanos,5562,Masculino
+Carlos Rodrigues,Coordenador,8710,Masculino
+Felipe Almeida,Vendedor,10383,Masculino
+Camila Souza,Analista de Dados,8169,Feminino
+Carlos Santos,Estagiário,4598,Masculino
+Fernanda Lima,Vendedor,5247,Feminino
+Larissa Nascimento,Coordenador,6987,Feminino
+André Rubeniano,Designer UX,7518,Masculino
+Beatriz Pereira,Designer UX,9036,Feminino
+Ana Almeida,Analista de Dados,14488,Feminino
+Carlos Silva,Gerente de Projetos,14363,Masculino
+Fernando Santos,Coordenador,0,Masculino
+Marina Costa,Recursos Humanos,6808,Feminino
+João Rodrigues,Vendedor,10523,Masculino
+Letícia Oliveira,Coordenador,5011,Feminino
+Paula Silva,Analista de Dados,3540,Feminino
+Mateus Rubeniano,Vendedor,11900,Masculino
+Beatriz Santos,Analista de Dados,13098,Feminino
+Carlos Pereira,Analista de Dados,12199,Masculino
+Beatriz Oliveira,Gerente de Projetos,12376,Feminino
+Letícia Nascimento,Desenvolvedor,11895,Feminino
+Paula Costa,Gerente de Projetos,13641,Feminino
+Marina Souza,Designer UX,8714,Feminino
+Camila Oliveira,Vendedor,3751,Feminino
+Ana Lima,Desenvolvedor,9871,Feminino
+Amanda Rodrigues,Recursos Humanos,10557,Feminino
+Lucas Rodrigues,Estagiário,5558,Masculino
+Mateus Santos,Analista de Dados,3671,Masculino
+Carlos Silva,Analista de Dados,13211,Masculino
+Bruno Rubeniano,Vendedor,9822,Masculino
+Fernanda Costa,Vendedor,5473,Feminino
+Beatriz Rodrigues,Analista de Dados,0,Feminino
+Julia Oliveira,Gerente de Projetos,7072,Feminino
+Julia Pereira,Coordenador,12599,Feminino
+Tiago Souza,Gerente de Projetos,9597,Masculino
+Carlos Rodrigues,Designer UX,5007,Masculino
+Mateus Lima,Gerente de Projetos,8865,Masculino
+Julia Costa,Diretor,8485,Feminino
+Camila Oliveira,Diretor,6541,Feminino
+Ricardo Lima,Estagiário,5686,Masculino
+Letícia Rubeniano,Designer UX,9849,Feminino
+Julia Oliveira,Desenvolvedor,12164,Feminino
+Paula Almeida,Designer UX,5308,Feminino
+Fernando Rodrigues,Designer UX,4805,Masculino
+Felipe Costa,Estagiário,6836,Masculino
+Paula Rubeniano,Diretor,7709,Feminino
+Paula Silva,Estagiário,3964,Feminino
+Fernanda Silva,Analista de Dados,12004,Feminino
+Julia Rubeniano,Estagiário,4678,Feminino
+Felipe Souza,Desenvolvedor,14484,Masculino
+Beatriz Souza,Gerente de Projetos,10357,Feminino
+Ricardo Oliveira,Gerente de Projetos,0,Masculino
+Felipe Almeida,Coordenador,9294,Masculino
+Beatriz Oliveira,Desenvolvedor,14504,Feminino
+Letícia Santos,Estagiário,14982,Feminino
+Tiago Almeida,Gerente de Projetos,12458,Masculino
+Marina Silva,Coordenador,3781,Feminino
+Ana Lima,Desenvolvedor,2546,Feminino
+Fernando Costa,Coordenador,9225,Masculino
+Ricardo Silva,Designer UX,10978,Masculino
+Ana Almeida,Desenvolvedor,10895,Feminino
+Letícia Nascimento,Designer UX,11635,Feminino
+Lucas Nascimento,Designer UX,6842,Masculino
+Carlos Almeida,Designer UX,12259,Masculino
+Marina Rodrigues,Designer UX,10002,Feminino
+Lucas Souza,Desenvolvedor,5907,Masculino
+Beatriz Almeida,Diretor,7464,Feminino
+Paula Rodrigues,Estagiário,12461,Feminino
+Fernanda Rubeniano,Desenvolvedor,9622,Feminino
+Ana Santos,Vendedor,11587,Feminino
+Bruno Oliveira,Vendedor,6891,Masculino
+André Pereira,Coordenador,0,Masculino
+Beatriz Rubeniano,Coordenador,11935,Feminino
+Beatriz Oliveira,Estagiário,12035,Feminino
+João Almeida,Analista de Dados,11294,Masculino
+Tiago Almeida,Estagiário,11340,Masculino
+André Souza,Designer UX,12700,Masculino
+Carlos Almeida,Estagiário,6508,Masculino
+João Oliveira,Recursos Humanos,7707,Masculino
+João Santos,Coordenador,13995,Masculino
+Camila Costa,Estagiário,8612,Feminino
+Marina Souza,Diretor,9901,Feminino
+Paula Rodrigues,Analista de Dados,4635,Feminino
+Carlos Souza,Estagiário,4386,Masculino
+Mateus Almeida,Desenvolvedor,4115,Masculino
+Paula Almeida,Desenvolvedor,5710,Feminino
+Beatriz Costa,Diretor,5587,Feminino
+Bruno Costa,Designer UX,5535,Masculino
+Mateus Costa,Coordenador,13209,Masculino
+Larissa Silva,Analista de Dados,10478,Feminino
+Lucas Rubeniano,Gerente de Projetos,11962,Masculino
+Lucas Pereira,Recursos Humanos,0,Masculino
+Amanda Nascimento,Designer UX,12965,Feminino
+Marina Souza,Gerente de Projetos,9136,Feminino
+Fernanda Souza,Estagiário,11040,Feminino
+Carlos Oliveira,Gerente de Projetos,14695,Masculino
+Paula Lima,Analista de Dados,9501,Feminino
+Tiago Costa,Estagiário,13369,Masculino
+Julia Costa,Coordenador,7515,Feminino
+Carlos Nascimento,Vendedor,14586,Masculino
+Paula Almeida,Estagiário,12479,Feminino
+Ricardo Nascimento,Gerente de Projetos,8453,Masculino
+Bruno Lima,Recursos Humanos,8847,Masculino
+André Almeida,Coordenador,14344,Masculino
+Camila Rubeniano,Gerente de Projetos,8879,Feminino
+André Nascimento,Diretor,10190,Masculino
+Carlos Souza,Designer UX,8901,Masculino
+Carlos Lima,Analista de Dados,13453,Masculino
+Amanda Rodrigues,Coordenador,9894,Feminino
+Tiago Souza,Recursos Humanos,6901,Masculino
+Ricardo Silva,Estagiário,6366,Masculino
+Ana Lima,Estagiário,0,Feminino
+Mateus Almeida,Gerente de Projetos,14817,Masculino
+Fernando Oliveira,Designer UX,6541,Masculino
+Ricardo Souza,Diretor,12006,Masculino
+João Rubeniano,Recursos Humanos,3699,Masculino
+Fernanda Costa,Analista de Dados,3535,Feminino
+Camila Almeida,Coordenador,5551,Feminino
+André Rubeniano,Gerente de Projetos,7506,Masculino
+Letícia Rubeniano,Gerente de Projetos,14064,Feminino
+André Nascimento,Gerente de Projetos,4053,Masculino
+Lucas Silva,Diretor,7717,Masculino
+Beatriz Rodrigues,Estagiário,4712,Feminino
+João Pereira,Gerente de Projetos,8161,Masculino
+Mateus Pereira,Recursos Humanos,2880,Masculino
+Paula Oliveira,Desenvolvedor,4312,Feminino
+Amanda Nascimento,Analista de Dados,8661,Feminino
+Ana Rodrigues,Analista de Dados,10929,Feminino
+Tiago Rodrigues,Vendedor,6153,Masculino
+João Souza,Recursos Humanos,3493,Masculino
+Mateus Santos,Analista de Dados,6756,Masculino
+Bruno Rubeniano,Recursos Humanos,0,Masculino
+Paula Lima,Gerente de Projetos,6528,Feminino
+Paula Lima,Diretor,14196,Feminino
+Lucas Pereira,Recursos Humanos,6245,Masculino
+Camila Oliveira,Gerente de Projetos,4022,Feminino
+Felipe Lima,Desenvolvedor,3253,Masculino
+Larissa Pereira,Desenvolvedor,3047,Feminino
+André Silva,Analista de Dados,9527,Masculino
+Bruno Santos,Recursos Humanos,9684,Masculino
+Bruno Pereira,Vendedor,6131,Masculino
+Marina Costa,Coordenador,10106,Feminino
+Felipe Lima,Diretor,14224,Masculino
+Lucas Lima,Recursos Humanos,12616,Masculino
+Ricardo Rubeniano,Analista de Dados,7479,Masculino
+Letícia Rubeniano,Vendedor,8468,Feminino
+Letícia Nascimento,Diretor,12820,Feminino
+Mateus Almeida,Analista de Dados,13856,Masculino
+Tiago Silva,Coordenador,9433,Masculino
+Felipe Costa,Gerente de Projetos,5328,Masculino
+Felipe Nascimento,Coordenador,3013,Masculino
+Larissa Costa,Desenvolvedor,0,Feminino
+Julia Pereira,Vendedor,3777,Feminino
+Lucas Oliveira,Designer UX,14056,Masculino
+Marina Rubeniano,Diretor,2615,Feminino
+Camila Rodrigues,Estagiário,11745,Feminino
+Camila Rodrigues,Coordenador,7542,Feminino
+Lucas Silva,Designer UX,4962,Masculino
+Carlos Oliveira,Analista de Dados,8921,Masculino
+Marina Costa,Analista de Dados,5637,Feminino
+Julia Lima,Coordenador,14520,Feminino
+Bruno Santos,Recursos Humanos,3597,Masculino
+Letícia Almeida,Vendedor,9595,Feminino
+Paula Pereira,Gerente de Projetos,2958,Feminino
+Fernando Pereira,Estagiário,14221,Masculino
+Beatriz Nascimento,Analista de Dados,4539,Feminino
+Fernanda Almeida,Gerente de Projetos,5421,Feminino
+Camila Rubeniano,Estagiário,8792,Feminino
+Ana Souza,Analista de Dados,5595,Feminino
+Carlos Almeida,Estagiário,8766,Masculino
+Fernanda Almeida,Designer UX,11751,Feminino
